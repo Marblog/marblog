@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Marblog Banner" width="100%" />
+<img src="https://raw.githubusercontent.com/Marblog/marblog/main/assets/banner.svg" alt="Marblog Banner" width="100%" />
 
 <br/><br/>
 
