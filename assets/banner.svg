@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Marblog banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f8ff"/>
+      <stop offset="55%" stop-color="#e8f1ff"/>
+      <stop offset="100%" stop-color="#dceaff"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0ea5b7"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#c9dcff" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#93b8ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#93b8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <!-- 左侧竖条 -->
+  <rect x="0" y="0" width="8" height="300" fill="url(#bar)"/>
+
+  <!-- 右侧光晕 + 同心圆 + 波形（呼应振动诊断） -->
+  <circle cx="960" cy="150" r="170" fill="url(#glow)"/>
+  <g fill="none" stroke="#2563eb" opacity="0.18">
+    <circle cx="960" cy="150" r="52"/>
+    <circle cx="960" cy="150" r="86"/>
+    <circle cx="960" cy="150" r="120"/>
+  </g>
+  <g stroke="url(#wave)" fill="none" stroke-linecap="round">
+    <path d="M812 150 C 840 150, 848 96, 872 96 S 900 204, 924 204 S 952 120, 976 120 S 1004 180, 1028 180 S 1056 142, 1080 150 S 1104 158, 1120 150"
+          stroke-width="3.5" opacity="0.9"/>
+  </g>
+  <g fill="#2563eb" opacity="0.35">
+    <circle cx="960" cy="150" r="5"/>
+    <circle cx="872" cy="96" r="4"/>
+    <circle cx="1028" cy="180" r="4"/>
+  </g>
+
+  <!-- 文本 -->
+  <text x="52" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="58" font-weight="700" fill="#0f1b2d" letter-spacing="-1">Marblog</text>
+  <rect x="54" y="136" width="150" height="5" rx="2.5" fill="url(#bar)"/>
+  <text x="52" y="182" font-family="-apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#1e40af">全栈开发工程师</text>
+  <text x="52" y="220" font-family="-apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#53637a">工业智能化 · 振动诊断 · 微服务架构</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="#3b5b8c" opacity="0.85">
+    <text x="52" y="262">// build reliable systems, one commit at a time.</text>
+  </g>
+</svg>
