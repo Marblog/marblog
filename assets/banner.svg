@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Marblog banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Majie banner">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#f4f8ff"/>
@@ -46,7 +46,7 @@
   </g>
 
   <!-- 文本 -->
-  <text x="52" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="58" font-weight="700" fill="#0f1b2d" letter-spacing="-1">Marblog</text>
+  <text x="52" y="118" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="58" font-weight="700" fill="#0f1b2d" letter-spacing="-1">Majie</text>
   <rect x="54" y="136" width="150" height="5" rx="2.5" fill="url(#bar)"/>
   <text x="52" y="182" font-family="-apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#1e40af">全栈开发工程师</text>
   <text x="52" y="220" font-family="-apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" fill="#53637a">工业智能化 · 振动诊断 · 微服务架构</text>
